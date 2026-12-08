@@ -4,6 +4,7 @@ import { locations } from "@/data/locations";
 import { products } from "@/data/products";
 import { getWhatsAppUrl } from "@/lib/whatsapp";
 import { Brand, Call, WhatsApp } from "./UI";
+import { BottomNav } from "./BottomNav";
 
 const pages = [["Home", "/"], ["About Us", "/about/"], ["Rental Equipment", "/rental-equipment/"],
   ["Service Areas", "/service-areas/"], ["Gallery", "/gallery/"], ["Contact Us", "/contact/"]];
@@ -58,8 +59,11 @@ export function Footer() {
 }
 
 export function FloatingContact() {
-  return <aside className="quick-contact" aria-label="Direct contact">
-    <a href={`tel:${business.phone}`} data-event="call_click" className="floating-call" title="Call DB Ladders"><Phone size={21} /><span>Call Now</span></a>
-    <a href={getWhatsAppUrl()} data-event="whatsapp_click" className="floating-whatsapp" title="WhatsApp DB Ladders"><MessageCircle size={23} /><span>WhatsApp Now</span></a>
-  </aside>;
+  return <>
+    <BottomNav />
+    <aside className="quick-contact" aria-label="Direct contact">
+      <a href={`tel:${business.phone}`} data-event="call_click" className="floating-call" title="Call DB Ladders"><Phone size={21} /><span>Call Now</span></a>
+      <a href={getWhatsAppUrl()} data-event="whatsapp_click" className="floating-whatsapp" title="WhatsApp DB Ladders"><MessageCircle size={23} /><span>WhatsApp Now</span></a>
+    </aside>
+  </>;
 }
