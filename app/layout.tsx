@@ -5,6 +5,7 @@ import "@fontsource-variable/manrope";
 import "./styles.css";
 import { Header, Footer, FloatingContact } from "@/components/Shell";
 import { Analytics } from "@/components/Analytics";
+import { LanguageProvider } from "@/components/Language";
 import { absolute, indexable } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -18,6 +19,8 @@ export const metadata: Metadata = {
 export default function Layout({ children }: { children: ReactNode }) {
   return <html lang="en-IN"><body>
     <a className="skip" href="#main-content">Skip to content</a>
-    <Header /><main id="main-content">{children}</main><Footer /><FloatingContact /><Analytics />
+    <LanguageProvider>
+      <Header /><main id="main-content">{children}</main><Footer /><FloatingContact /><Analytics />
+    </LanguageProvider>
   </body></html>;
 }

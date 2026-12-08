@@ -5,6 +5,7 @@ import { products } from "@/data/products";
 import { getWhatsAppUrl } from "@/lib/whatsapp";
 import { Brand, Call, WhatsApp } from "./UI";
 import { BottomNav } from "./BottomNav";
+import { LanguageSwitcher } from "./Language";
 
 const pages = [["Home", "/"], ["About Us", "/about/"], ["Rental Equipment", "/rental-equipment/"],
   ["Service Areas", "/service-areas/"], ["Gallery", "/gallery/"], ["Contact Us", "/contact/"]];
@@ -31,13 +32,14 @@ export function Header() {
       <span>Ladder &amp; Scaffolding Rentals Across Bangalore</span>
       <div><a href={`tel:${business.phone}`} data-event="call_click"><Phone size={13} />{business.phoneLabel}</a>
       <a href={getWhatsAppUrl()} data-event="whatsapp_click" aria-label="WhatsApp DB Ladders"><MessageCircle size={15} /></a>
-      <a href="/service-areas/bangalore/"><MapPin size={14} /> Bangalore</a></div>
+      <a href="/service-areas/bangalore/"><MapPin size={14} /> Bangalore</a>
+      <LanguageSwitcher compact /></div>
     </div></div>
     <div className="wrap navbar"><Brand />
       <nav className="desktop-nav" aria-label="Main"><NavLinks /></nav>
       <Call className="button navy header-call" />
       <details className="mobile-nav"><summary aria-label="Navigation menu"><Menu /></summary>
-        <nav aria-label="Mobile main"><NavLinks /><div className="actions"><Call /><WhatsApp>WhatsApp</WhatsApp></div></nav>
+        <nav aria-label="Mobile main"><NavLinks /><div className="actions"><Call /><WhatsApp>WhatsApp</WhatsApp><LanguageSwitcher /></div></nav>
       </details>
     </div>
   </header>;
@@ -54,7 +56,7 @@ export function Footer() {
         <a href="/service-areas/">Bangalore and surrounding areas</a></div>
     </div>
     <div className="footer-bottom"><span>© {new Date().getFullYear()} DB Ladders</span><a href="/privacy-policy/">Privacy Policy</a>
-      <a href="/rental-terms/">Rental Terms</a>{business.credit && <span>Designed &amp; Developed by INNOSIFY</span>}</div>
+      <a href="/rental-terms/">Rental Terms</a><LanguageSwitcher />{business.credit && <span>Designed &amp; Developed by INNOSIFY</span>}</div>
   </div></footer>;
 }
 

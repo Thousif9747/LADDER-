@@ -30,6 +30,12 @@ svg { flex: none; vertical-align: middle; }
 .topbar-inner, .topbar-inner div, .topbar-inner a { display: flex; align-items: center; gap: 9px; }
 .topbar-inner { justify-content: space-between; min-height: 38px; }
 .topbar-inner div { gap: 22px; }
+.lang-switch { display: inline-flex; align-items: center; border: 1px solid currentColor; border-radius: 999px; overflow: hidden; }
+.lang-switch button { border: 0; background: transparent; color: inherit; padding: 4px 9px; font-size: 11px; font-weight: 750; line-height: 1.2; }
+.lang-switch button[aria-pressed="true"] { background: #fff; color: var(--navy); }
+.lang-switch.compact button { padding: 3px 8px; font-size: 10px; }
+.footer .lang-switch button[aria-pressed="true"] { background: #8ee2d9; color: var(--deep); }
+.mobile-nav .lang-switch { color: var(--navy); }
 .navbar { display: flex; align-items: center; justify-content: space-between; gap: 22px; min-height: 77px; position: relative; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 21px; letter-spacing: -.045em; white-space: nowrap; margin: 0; }
 .brand-accent { color: var(--teal); }
@@ -228,7 +234,7 @@ summary::-webkit-details-marker { display: none; }
   .section { padding-block: 46px; }
   .topbar-inner { min-height: 31px; font-size: 10px; }
   .topbar-inner div { gap: 8px; }
-  .topbar-inner div a:first-child, .topbar-inner div a:last-child { display: none; }
+  .topbar-inner div > a { display: none; }
   .hero-grid, .split, .faq-layout { grid-template-columns: 1fr; }
   .hero-grid { padding-block: 29px 31px; gap: 24px; }
   .hero h1 { font-size: clamp(2.35rem, 9.2vw, 3.35rem); margin-bottom: 14px; }
