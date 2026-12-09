@@ -5,7 +5,7 @@ export const WHATSAPP_NUMBER = business.whatsapp;
 
 export function getWhatsAppUrl(product?: string, location?: string) {
   const request = product
-    ? `I am interested in renting ${product}.`
+    ? `I am interested in renting or hiring ${product}.`
     : location
       ? `I am looking for ladder or scaffolding rental services in ${location}.`
       : "I would like to enquire about ladder and scaffolding rentals.";

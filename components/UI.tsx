@@ -52,10 +52,10 @@ export function ProductCard({ product }: { product: (typeof products)[number] })
   return <article className="product-card">
     <a className="product-link" href={getWhatsAppUrl(product.name)} data-event="whatsapp_click" data-product={product.name}>
       <div className="product-photo"><img src={product.image} alt={`Illustrative ${product.name.toLowerCase()}`} width="520" height="390" loading="lazy" /></div>
-      <div className="product-copy"><h3>{product.name} Rental</h3><p>{product.summary}</p>
+      <div className="product-copy"><h3>{product.name} Rental &amp; Hire</h3><p>{product.summary}</p>
         <ul className="tags">{product.applications.map(application => <li key={application}>{application}</li>)}</ul>
-        <p className="price">Contact for Rental Price</p>
-        <span className="button product-action"><MessageCircle size={17} aria-hidden="true" /> Rent {product.name}<ArrowRight size={16} aria-hidden="true" /></span>
+        <p className="price">Contact for Rental / Hire Charges</p>
+        <span className="button product-action"><MessageCircle size={17} aria-hidden="true" /> Rent or Hire {product.name}<ArrowRight size={16} aria-hidden="true" /></span>
       </div>
     </a>
   </article>;
@@ -70,8 +70,8 @@ export function FAQ({ questions, schema = true }: { questions: readonly Question
 
 export function Quote({ location, title = "Let’s get your rental arranged." }: { location?: string; title?: string }) {
   return <section className="wrap quote-section"><div className="quote">
-    <div><span className="eyebrow">TALK TO DB LADDERS</span><h2>{title}</h2><p>Share your project, working height and rental dates with our team.</p></div>
-    <div className="actions"><WhatsApp location={location}>Get your rental quote</WhatsApp><Call /></div>
+    <div><span className="eyebrow">TALK TO DB LADDERS</span><h2>{title}</h2><p>Share your project, working height and rental or hire dates with our team.</p></div>
+    <div className="actions"><WhatsApp location={location}>Get your rental or hire quote</WhatsApp><Call /></div>
   </div></section>;
 }
 

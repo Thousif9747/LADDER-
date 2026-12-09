@@ -17,7 +17,7 @@ export default function Home() {
     <Hero /><Benefits />
     <section className="section equipment-section"><div className="wrap">
       <div className="section-row"><Intro label="RENTAL CATALOGUE" title="Find the Right Equipment for Your Project">
-        Browse ladders, scaffolding and height access equipment for your next job.
+        Browse ladders, scaffolding and height access equipment for rent or hire for your next job.
       </Intro><a className="button secondary" href="/rental-equipment/">View all equipment <ArrowRight size={17} /></a></div>
       <p className="image-note">Equipment images are illustrative. Confirm models and availability with our team.</p>
       <EquipmentGrid />

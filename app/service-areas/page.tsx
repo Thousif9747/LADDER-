@@ -2,8 +2,8 @@ import { LocationSearch } from "@/components/Interactive";
 import { Breadcrumbs, FAQ, Intro, PageHeading, Quote } from "@/components/UI";
 import { metadata as pageMetadata } from "@/lib/seo";
 
-const title = "Ladder & Scaffolding Rental Service Areas";
-const description = "Find DB Ladders rental coverage across Bangalore and 20 surrounding locations including Whitefield, Hoskote, Malur and Sarjapur.";
+const title = "Ladder & Scaffolding Rental & Hire Service Areas";
+const description = "Find DB Ladders ladder and scaffolding rental and hire coverage across Bangalore and 20 surrounding locations including Whitefield, Hoskote, Malur and Sarjapur.";
 export const metadata = pageMetadata(title, description, "/service-areas/");
 
 export default function Page() {

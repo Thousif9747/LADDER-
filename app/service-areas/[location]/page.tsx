@@ -18,7 +18,7 @@ async function getLocation({ params }: Props) {
   const { location } = await params;
   return locations.find(area => area.slug === location) ?? notFound();
 }
-function title(name: string) { return `Ladder & Scaffolding Rental in ${name}`; }
+function title(name: string) { return `Ladder & Scaffolding Rental & Hire in ${name}`; }
 
 export async function generateMetadata(props: Props) {
   const area = await getLocation(props);
@@ -34,7 +34,7 @@ export default async function Page(props: Props) {
     <section className="page-heading"><div className="wrap">
       <span className="eyebrow">DB LADDERS SERVICE AREA</span><h1>{title(area.name)}</h1>
       <p>{area.intro}</p>
-      <div className="actions"><WhatsApp location={area.name}>Get Rental Quote in {area.name}</WhatsApp><Call /></div>
+      <div className="actions"><WhatsApp location={area.name}>Get Rental &amp; Hire Quote in {area.name}</WhatsApp><Call /></div>
     </div></section>
 
     <section className="section"><div className="wrap split top">
@@ -61,19 +61,19 @@ export default async function Page(props: Props) {
         <h2>Available ladder and scaffolding categories</h2>
         <p>These rental categories are available to discuss for projects in {area.name}.</p>
         <div className="compact-list">{relevant.map(product => <article className="compact-card" key={product.slug}>
-          <h3><a href={product.path}>{product.name} Rental in {area.name} <ArrowRight size={16} /></a></h3>
+          <h3><a href={product.path}>{product.name} Rental &amp; Hire in {area.name} <ArrowRight size={16} /></a></h3>
           <p>{product.summary}</p>
           <WhatsApp className="text-link" product={product.name} location={area.name}>Enquire on WhatsApp</WhatsApp>
         </article>)}</div>
         <h2>Frequently asked questions</h2>
         <FAQ questions={[
           area.faq,
-          ["How do I confirm equipment availability?", "Send your rental dates, site landmark and working height by WhatsApp or call +91 9035553127. The team can confirm suitable equipment, charges and rental arrangements."],
+          ["How do I confirm hire availability?", "Send your rental or hire dates, site landmark and working height by WhatsApp or call +91 9035553127. The team can confirm suitable equipment, charges and rental arrangements."],
         ]} />
       </Reveal>
       <Reveal>
         <h2>All rental categories</h2>
-        <ul className="plain-links">{products.map(product => <li key={product.slug}><a href={product.path}>{product.name} Rental</a></li>)}</ul>
+        <ul className="plain-links">{products.map(product => <li key={product.slug}><a href={product.path}>{product.name} Rental &amp; Hire</a></li>)}</ul>
         <h2>Nearby service areas</h2>
         <ul className="plain-links">{locations.filter(l => area.nearby.includes(l.slug)).map(l => <li key={l.slug}><a href={l.path}>{l.name}</a></li>)}</ul>
         <a href="/service-areas/" className="text-link">Browse all 21 service areas <ArrowRight size={16} /></a>

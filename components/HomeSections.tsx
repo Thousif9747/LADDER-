@@ -16,7 +16,7 @@ export function Hero() {
     <Reveal className="hero-copy">
       <span className="eyebrow hero-label"><span /> YOUR HEIGHT ACCESS RENTAL PARTNER</span>
       <h1>Ladder &amp; Scaffolding Rentals <em>in Bangalore</em></h1>
-      <p>DB Ladders provides ladder and scaffolding rentals for construction, painting, electrical, maintenance and industrial projects across Bangalore and surrounding locations.</p>
+      <p>DB Ladders provides ladder and scaffolding rentals and hire for construction, painting, electrical, maintenance and industrial projects across Bangalore and surrounding locations.</p>
       <div className="actions"><WhatsApp /><Call /></div>
       <a className="text-link hero-link" href="/rental-equipment/">Explore Rental Equipment <ArrowRight size={19} /></a>
     </Reveal>
@@ -33,7 +33,7 @@ export function Hero() {
 
 const benefits = [
   [Layers3, "Wide Equipment Range", "Ladders, scaffold towers and working platforms."],
-  [CalendarDays, "Flexible Rental Enquiries", "Tell us your dates and project requirements."],
+  [CalendarDays, "Flexible Rental & Hire Enquiries", "Tell us your dates and project requirements."],
   [MapPin, "Local Service Coverage", "Bangalore and surrounding locations."],
   [MessageCircle, "Direct Customer Support", "Talk to our team by phone or WhatsApp."],
 ] as const;

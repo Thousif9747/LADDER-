@@ -15,4 +15,4 @@ export const business = {
   credit: process.env.NEXT_PUBLIC_DEVELOPER_CREDIT === "true",
 };
 
-export const description = "DB Ladders provides ladder and scaffolding rental enquiries across Bangalore, Hoskote, Whitefield, Malur and nearby areas. Call or WhatsApp 9035553127.";
+export const description = "DB Ladders provides ladder and scaffolding rental and hire enquiries across Bangalore, Hoskote, Whitefield, Malur and nearby areas. Call or WhatsApp 9035553127.";

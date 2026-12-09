@@ -161,6 +161,14 @@ export const dictionary: Record<string, string> = {
   "Find Us on Google": "Google ನಲ್ಲಿ ನಮ್ಮನ್ನು ಕಂಡುಕೊಳ್ಳಿ",
   "Service area coverage": "ಸೇವಾ ಪ್ರದೇಶದ ವ್ಯಾಪ್ತಿ",
 
+  // Rental & hire wording
+  "Flexible Rental & Hire Enquiries": "ಹೊಂದಿಕೊಳ್ಳುವ ಬಾಡಿಗೆ ಮತ್ತು ಹೈರ್ ವಿಚಾರಣೆ",
+  "Contact for Rental / Hire Charges": "ಬಾಡಿಗೆ / ಹೈರ್ ಶುಲ್ಕಕ್ಕಾಗಿ ಸಂಪರ್ಕಿಸಿ",
+  "Rental & Hire Equipment": "ಬಾಡಿಗೆ ಮತ್ತು ಹೈರ್ ಉಪಕರಣಗಳು",
+  "Browse rental & hire equipment": "ಬಾಡಿಗೆ ಮತ್ತು ಹೈರ್ ಉಪಕರಣಗಳನ್ನು ನೋಡಿ",
+  "Equipment rental & hire information": "ಉಪಕರಣ ಬಾಡಿಗೆ ಮತ್ತು ಹೈರ್ ಮಾಹಿತಿ",
+  "Get your rental or hire quote": "ನಿಮ್ಮ ಬಾಡಿಗೆ ಅಥವಾ ಹೈರ್ ಉಲ್ಲೇಖವನ್ನು ಪಡೆಯಿರಿ",
+
   // Products
   "Aluminium Ladder": "ಅಲ್ಯೂಮಿನಿಯಂ ಏಣಿ",
   "Aluminium Scaffolding": "ಅಲ್ಯೂಮಿನಿಯಂ ಸ್ಕ್ಯಾಫೋಲ್ಡಿಂಗ್",
@@ -172,6 +180,10 @@ export const dictionary: Record<string, string> = {
 };
 
 const patterns: readonly [RegExp, (match: RegExpMatchArray) => string][] = [
+  [/^Rent or Hire (.+)$/i, m => `${m[1]} ಬಾಡಿಗೆ ಅಥವಾ ಹೈರ್`],
+  [/^Get Rental & Hire Quote in (.+)$/i, m => `${m[1]} ಗಾಗಿ ಬಾಡಿಗೆ ಮತ್ತು ಹೈರ್ ಉಲ್ಲೇಖ`],
+  [/^(.+) Rental & Hire in (.+)$/i, m => `${m[2]} ನಲ್ಲಿ ${m[1]} ಬಾಡಿಗೆ ಮತ್ತು ಹೈರ್`],
+  [/^(.+) Rental & Hire$/i, m => `${m[1]} ಬಾಡಿಗೆ ಮತ್ತು ಹೈರ್`],
   [/^Rent (.+)$/i, m => `${m[1]} ಬಾಡಿಗೆ`],
   [/^Get Rental Quote in (.+)$/i, m => `${m[1]} ಗಾಗಿ ಬಾಡಿಗೆ ಉಲ್ಲೇಖ`],
   [/^Ladder & Scaffolding Rental in (.+)$/i, m => `${m[1]} ನಲ್ಲಿ ಏಣಿ ಮತ್ತು ಸ್ಕ್ಯಾಫೋಲ್ಡಿಂಗ್ ಬಾಡಿಗೆ`],
