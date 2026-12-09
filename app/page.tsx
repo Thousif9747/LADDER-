@@ -1,6 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import { description } from "@/config/business";
-import { AboutSection, Benefits, CoverageTeaser, EquipmentGrid, Hero, IndustriesTeaser, Process, WhyChoose } from "@/components/HomeSections";
+import { AboutSection, Benefits, CoverageTeaser, EquipmentGrid, Hero, PopularServices, Process, WhyChoose } from "@/components/HomeSections";
 import { StructuredData } from "@/components/StructuredData";
 import { ReviewsSection } from "@/components/ReviewsSection";
 import { FAQ, Intro, MapSection, Quote } from "@/components/UI";
@@ -22,7 +22,7 @@ export default function Home() {
       <p className="image-note">Equipment images are illustrative. Confirm models and availability with our team.</p>
       <EquipmentGrid />
     </div></section>
-    <AboutSection /><Process /><IndustriesTeaser /><CoverageTeaser /><WhyChoose />
+    <AboutSection /><Process /><PopularServices /><CoverageTeaser /><WhyChoose />
     <section className="section band"><div className="wrap">
       <div className="section-row"><Intro label="RENTAL GUIDES" title="Plan your rental with our guides">
         Short, practical checklists for choosing equipment and preparing an enquiry.

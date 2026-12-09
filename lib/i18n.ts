@@ -161,6 +161,20 @@ export const dictionary: Record<string, string> = {
   "Find Us on Google": "Google ನಲ್ಲಿ ನಮ್ಮನ್ನು ಕಂಡುಕೊಳ್ಳಿ",
   "Service area coverage": "ಸೇವಾ ಪ್ರದೇಶದ ವ್ಯಾಪ್ತಿ",
 
+  // Popular service terms
+  "HIRE & RENTAL SERVICES": "ಹೈರ್ ಮತ್ತು ಬಾಡಿಗೆ ಸೇವೆಗಳು",
+  "Popular ladder and scaffolding services": "ಜನಪ್ರಿಯ ಏಣಿ ಮತ್ತು ಸ್ಕ್ಯಾಫೋಲ್ಡಿಂಗ್ ಸೇವೆಗಳು",
+  "Telescopic ladder hire": "ಟೆಲಿಸ್ಕೋಪಿಕ್ ಏಣಿ ಹೈರ್",
+  "Aluminum scaffolding rent": "ಅಲ್ಯೂಮಿನಿಯಂ ಸ್ಕ್ಯಾಫೋಲ್ಡಿಂಗ್ ಬಾಡಿಗೆ",
+  "Ladder hire": "ಏಣಿ ಹೈರ್",
+  "Scaffolding rental": "ಸ್ಕ್ಯಾಫೋಲ್ಡಿಂಗ್ ಬಾಡಿಗೆ",
+  "Aluminum ladder hire": "ಅಲ್ಯೂಮಿನಿಯಂ ಏಣಿ ಹೈರ್",
+  "Tower ladder rent": "ಟವರ್ ಏಣಿ ಬಾಡಿಗೆ",
+  "MS scaffolding rental": "MS ಸ್ಕ್ಯಾಫೋಲ್ಡಿಂಗ್ ಬಾಡಿಗೆ",
+  "Wheel ladder hire": "ಚಕ್ರದ ಏಣಿ ಹೈರ್",
+  "30 feet extension ladder rent": "30 ಅಡಿ ವಿಸ್ತರಣೆ ಏಣಿ ಬಾಡಿಗೆ",
+  "20 feet Aluminum ladder hire": "20 ಅಡಿ ಅಲ್ಯೂಮಿನಿಯಂ ಏಣಿ ಹೈರ್",
+
   // Rental & hire wording
   "Flexible Rental & Hire Enquiries": "ಹೊಂದಿಕೊಳ್ಳುವ ಬಾಡಿಗೆ ಮತ್ತು ಹೈರ್ ವಿಚಾರಣೆ",
   "Contact for Rental / Hire Charges": "ಬಾಡಿಗೆ / ಹೈರ್ ಶುಲ್ಕಕ್ಕಾಗಿ ಸಂಪರ್ಕಿಸಿ",

@@ -1,7 +1,9 @@
 import { ArrowRight, Building2, CalendarDays, CircleCheck, Factory, HardHat, House, Layers3, MapPin, MessageCircle, Phone, Search, Wrench } from "lucide-react";
 import { products } from "@/data/products";
 import { locations } from "@/data/locations";
-import { industries as coverageIndustries, type Industry } from "@/data/industries";
+import { type Industry } from "@/data/industries";
+import { popularServices } from "@/data/services";
+import { getWhatsAppUrl } from "@/lib/whatsapp";
 import { Call, Intro, ProductCard, WhatsApp } from "./UI";
 import { Reveal } from "./Interactive";
 
@@ -105,12 +107,15 @@ export const industryIcons: Record<Industry["icon"], typeof HardHat> = {
   hardhat: HardHat, layers: Layers3, wrench: Wrench, house: House, building: Building2, factory: Factory,
 };
 
-export function IndustriesTeaser() {
-  return <section className="section"><div className="wrap split">
-    <Reveal><Intro label="INDUSTRIES WE SERVE" title="Access equipment for many kinds of work">
-      From construction and painting to facility maintenance and retail fit-outs, tell us about your site and the work your team needs to reach.
-    </Intro><a className="text-link" href="/industries/">See all industries <ArrowRight size={16} /></a></Reveal>
-    <Reveal><div className="area-chips">{coverageIndustries.map(({ name }) => <a href="/industries/" key={name}><CircleCheck size={14} />{name}</a>)}</div>
-      <WhatsApp>Discuss Your Project Requirements</WhatsApp></Reveal>
+export function PopularServices() {
+  return <section className="section band"><div className="wrap split">
+    <Reveal><Intro label="HIRE &amp; RENTAL SERVICES" title="Popular ladder and scaffolding services">
+      Tell us the service you need, your working height and rental dates. Our team confirms equipment, availability and charges directly on WhatsApp.
+    </Intro><a className="text-link" href="/rental-equipment/">Browse all equipment <ArrowRight size={16} /></a></Reveal>
+    <Reveal><div className="service-chips">{popularServices.map(({ label, enquiry }) =>
+      <a className="service-chip" key={label} href={getWhatsAppUrl(enquiry)} data-event="whatsapp_click" data-product={enquiry}>
+        <CircleCheck size={15} aria-hidden="true" />{label}</a>)}</div>
+      <p className="image-note">Sizes and availability are confirmed by our team when you enquire.</p>
+    </Reveal>
   </div></section>;
 }
