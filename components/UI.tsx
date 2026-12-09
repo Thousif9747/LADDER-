@@ -10,8 +10,7 @@ import { StructuredData } from "./StructuredData";
 
 export function Brand() {
   return <a className="brand" href="/" aria-label="DB Ladders home">
-    <img src="/favicon.svg" alt="" width="42" height="42" />
-    <span>DB<span className="brand-accent"> LADDERS</span><small>HEIGHT ACCESS RENTALS</small></span>
+    <img src="/dbd-logo.png" alt="DB Ladder Scaffolding" width="180" height="186" />
   </a>;
 }
 

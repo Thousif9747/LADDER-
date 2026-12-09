@@ -15,7 +15,7 @@ export const offerCatalog = {
 };
 
 export const organization = {
-  ...provider, description, logo: absolute("/favicon.svg"),
+  ...provider, description, logo: absolute("/dbd-logo.png"),
   sameAs: business.maps ? [business.maps] : undefined,
   areaServed,
   hasOfferCatalog: offerCatalog,
@@ -30,7 +30,7 @@ export const localBusiness = {
   url: absolute("/"),
   description,
   image: absolute("/images/hero.webp"),
-  logo: absolute("/favicon.svg"),
+  logo: absolute("/dbd-logo.png"),
   sameAs: business.profile ? [business.profile, ...(business.maps ? [business.maps] : [])] : undefined,
   areaServed,
   hasOfferCatalog: offerCatalog,
