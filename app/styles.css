@@ -45,7 +45,7 @@ svg { flex: none; vertical-align: middle; }
 .reveal-glow { position: absolute; width: 260px; height: 260px; border-radius: 50%; background: radial-gradient(circle, #087f8c33, transparent 68%); filter: blur(8px); }
 .reveal-ring { position: absolute; width: 220px; height: 220px; border: 2px solid #087f8c66; border-radius: 50%; }
 .reveal-ring.two { width: 310px; height: 310px; border-color: #2563eb40; }
-.reveal-logo { position: relative; width: min(300px, 62vw); height: auto; filter: drop-shadow(0 18px 30px #17365d33); }
+.reveal-logo { position: relative; width: min(300px, 62vw); height: auto; opacity: 1; filter: drop-shadow(0 18px 30px #17365d33); }
 .reveal-track { position: fixed; left: 0; right: 0; bottom: 46px; display: flex; justify-content: center; }
 .reveal-bar { width: min(220px, 60vw); height: 3px; border-radius: 999px; background: linear-gradient(90deg, var(--navy), var(--teal)); transform-origin: left center; }
 .desktop-nav { display: flex; align-items: center; gap: clamp(13px, 1.8vw, 29px); font-size: 13px; font-weight: 700; }

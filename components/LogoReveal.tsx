@@ -3,16 +3,11 @@
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 
-const SEEN_KEY = "db-ladders-logo-reveal";
-
 export function LogoReveal() {
   const [show, setShow] = useState(true);
 
   useEffect(() => {
-    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const seen = sessionStorage.getItem(SEEN_KEY) === "seen";
-    if (reduced || seen) { setShow(false); return; }
-    sessionStorage.setItem(SEEN_KEY, "seen");
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { setShow(false); return; }
     const timer = window.setTimeout(() => setShow(false), 2350);
     return () => window.clearTimeout(timer);
   }, []);
@@ -28,9 +23,9 @@ export function LogoReveal() {
         <motion.div className="reveal-ring two" initial={{ scale: .5, opacity: 0 }} animate={{ scale: 1.5, opacity: [0, .55, 0] }}
           transition={{ duration: 1.8, delay: .28, ease: "easeOut" }} />
         <motion.img className="reveal-logo" src="/dbd-logo.png" alt="" width="300" height="310"
-          initial={{ scale: .68, opacity: 0, rotate: -5, y: 14 }}
+          initial={{ scale: .72, opacity: 1, rotate: -3, y: 12 }}
           animate={{ scale: 1, opacity: 1, rotate: 0, y: 0 }}
-          transition={{ type: "spring", stiffness: 130, damping: 15, mass: .8, delay: .1 }} />
+          transition={{ type: "spring", stiffness: 150, damping: 16, mass: .8 }} />
       </div>
       <div className="reveal-track"><motion.div className="reveal-bar"
         initial={{ scaleX: 0 }} animate={{ scaleX: 1 }} transition={{ duration: 2, ease: "easeInOut" }} /></div>
