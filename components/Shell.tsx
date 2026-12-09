@@ -49,7 +49,7 @@ export function Footer() {
   return <footer className="footer"><div className="wrap">
     <div className="footer-grid">
       <div><Brand /><p className="tagline">{business.tagline}</p><p>Ladder and scaffolding rental enquiries for home, commercial and industrial projects across Bangalore.</p></div>
-      <div><h2>Explore</h2>{pages.map(([name, path]) => <a key={path} href={path}>{name}</a>)}<a href="/industries/">Industries</a><a href="/faqs/">FAQs</a><a href="/rental-guides/">Rental Guides</a></div>
+      <div><h2>Explore</h2>{pages.map(([name, path]) => <a key={path} href={path}>{name}</a>)}<a href="/industries/">Industries</a><a href="/faqs/">FAQs</a><a href="/rental-guides/">Rental Guides</a><a href="/ladder-rental-bangalore/">Ladder Rental</a><a href="/scaffolding-rental-bangalore/">Scaffolding Rental</a></div>
       <div><h2>Rental &amp; Hire Equipment</h2>{products.map(product => <a key={product.path} href={product.path}>{product.name}</a>)}</div>
       <div><h2>Contact</h2><Call className="footer-link">{business.phoneLabel}</Call><WhatsApp className="footer-link">WhatsApp DB Ladders</WhatsApp>
         <a href={business.profile} data-event="google_profile_click">Google Business Profile <ArrowUpRight size={14} /></a>

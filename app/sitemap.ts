@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
   const paths = [
     "/", "/about/", "/rental-equipment/", "/service-areas/", "/industries/", "/gallery/", "/faqs/",
-    "/contact/", "/privacy-policy/", "/rental-guides/",
+    "/contact/", "/privacy-policy/", "/rental-guides/", "/ladder-rental-bangalore/", "/scaffolding-rental-bangalore/",
     ...products.map(p => p.path), ...locations.map(l => l.path), ...rentalGuides.map(g => g.path),
   ];
   return paths.map(path => ({
